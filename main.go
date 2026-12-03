@@ -1,0 +1,19 @@
+package main
+
+import (
+	"fmt"
+	"os"
+
+	"adventofcode/day01"
+)
+
+func read(path string) string {
+	data, _ := os.ReadFile(path)
+	return string(data)
+}
+
+func main() {
+	input := read("day01/input.txt")
+	fmt.Println("day 1 part 1:", day01.Part1(input))
+	fmt.Println("day 1 part 2:", day01.Part2(input))
+}
