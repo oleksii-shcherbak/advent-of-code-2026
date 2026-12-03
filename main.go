@@ -5,6 +5,7 @@ import (
 	"os"
 
 	"adventofcode/day01"
+	"adventofcode/day02"
 )
 
 func read(path string) string {
@@ -13,7 +14,13 @@ func read(path string) string {
 }
 
 func main() {
+	// Day 1
 	input := read("day01/input.txt")
 	fmt.Println("day 1 part 1:", day01.Part1(input))
 	fmt.Println("day 1 part 2:", day01.Part2(input))
+
+	// Day 2
+	input = read("day02/input.txt")
+	fmt.Println("day 2 part 1:", day02.Part1(input))
+	// fmt.Println("day 2 part 2:", day02.Part2(input))
 }
